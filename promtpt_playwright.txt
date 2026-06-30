@@ -1,0 +1,17 @@
+TICKET: EXT_LINK-2294 bạn hãy thực hiện playwight với ticket này
+1. File Excel Test Case
+- Danh sách BB-TC-NNN và mô tả từng bước: File EXT_LINK-2294_Blackbox_TestCases_VN.xlsx 
+2. Test Data
+- Username/password của từng test case: usernamepassword.txt
+- Tên property (rent_name) dùng để tìm/edit File EXT_LINK-2294_Blackbox_TestCases_VN.xlsx  Sheet Test Data
+- Địa chỉ (rent_addr1/2/3), giá trị tiền, commission rate File EXT_LINK-2294_Blackbox_TestCases_VN.xlsx  Sheet Test Data
+- Đường dẫn ảnh D:\playwright\docs\EXT_LINK-2294
+- Danh mục ảnh (category) cần chọn — "省エネ性能ラベル, 省エネ部位ラベル"
+3. File .md màn hình
+
+- Mô tả các element mới xuất hiện trong ticket này D:\playwright\docs\EXT_LINK-2294
+- Tùy chọn D:\playwright\docs\EXT_LINK-2294/raw mô tả yêu cầu
+- Screenshot/video màn hình thực tế — tương tự ticket EXT_LINK-2287 dùng chung common
+- Số lượng TC — File EXT_LINK-2294_Blackbox_TestCases_VN.xlsx  bao nhiêu test case ở sheet TC_EXT_LINK-2294 đếm theo côt TC_ID
+- Code mẫu — tôi sẽ theo đúng pattern hiện tại ticket EXT_LINK-2287
+
